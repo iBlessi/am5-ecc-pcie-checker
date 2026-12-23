@@ -1,5 +1,7 @@
 # am5-ecc-pcie-checker
 
+**Interactive web checker:** [AM5 ECC & PCIe Lane-Sharing Compatibility Checker on TechFuelHQ](https://techfuelhq.com/tools/am5-ecc-compatibility-checker/) · [Open Hardware Datasets](https://techfuelhq.com/data/)
+
 Dependency-free Python 3 CLI and manufacturer-sourced dataset auditing two common Socket AM5 build traps:
 
 1. **ECC UDIMM compatibility (`138` board x CPU pairs, `159` SHA-256 vendor excerpts):** distinguishes desktop Raphael/Granite Ridge chips and `Ryzen PRO 8000` APUs from consumer monolithic APUs (`Ryzen 7 8700G` and non-PRO `Ryzen 5 8600G`), which ASUS's exact CPU-support rows mark `ECC DIMM support: No` despite generic platform notes.
