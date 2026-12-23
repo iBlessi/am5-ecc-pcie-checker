@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "am5check"
+version = "1.0.0"
+description = "Dependency-free Python CLI auditing Socket AM5 ECC UDIMM compatibility and PCIe 5.0 x16 / M.2 lane-sharing bifurcation."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "DATA-LICENSE-CC-BY-4.0.txt"]
+authors = [
+  { name = "Lowell K. Wood IV", email = "contact@techfuelhq.com" }
+]
+keywords = ["am5", "ryzen", "ecc", "pcie", "motherboard", "homelab", "cli"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Environment :: Console",
+  "Intended Audience :: System Administrators",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: System :: Hardware",
+]
+
+[project.urls]
+Homepage = "https://github.com/iBlessi/am5-ecc-pcie-checker"
+Repository = "https://github.com/iBlessi/am5-ecc-pcie-checker"
+Tool = "https://techfuelhq.com/tools/am5-ecc-compatibility-checker/"
+Dataset = "https://techfuelhq.com/data/"
+
+[project.scripts]
+am5check = "am5check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.data-files]
+"share/am5check/data" = ["data/am5-ecc-compatibility.json", "data/am5-9800x3d-motherboard-vrm-lane-matrix-2026.csv"]

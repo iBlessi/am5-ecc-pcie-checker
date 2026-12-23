@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "am5-ecc-pcie-checker: Socket AM5 ECC UDIMM Compatibility & PCIe/M.2 Lane-Sharing Auditor"
+message: "If you use this software or dataset, please cite it using this metadata."
+type: software
+authors:
+  - family-names: Wood
+    given-names: Lowell K.
+    name-suffix: IV
+    affiliation: TechFuelHQ
+repository-code: "https://github.com/iBlessi/am5-ecc-pcie-checker"
+url: "https://techfuelhq.com/tools/am5-ecc-compatibility-checker/"
+license:
+  - MIT
+  - CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-23"
+keywords:
+  - am5
+  - ryzen
+  - ecc-memory
+  - pcie-bifurcation
+  - m2-lane-sharing
+  - homelab
+  - open-data
+references:
+  - type: dataset
+    title: "TechFuelHQ Open Hardware Verification Corpus v1.0.0"
+    doi: "10.5281/zenodo.25391953"
+    url: "https://doi.org/10.5281/zenodo.25391953"
+    license: CC-BY-4.0
